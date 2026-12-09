@@ -30,8 +30,8 @@ AUTO DEPOSIT BENEFITS:
 - Emergency Buffer $50 if $200 saved, Round-Ups, Auto Pay, No late fee
 
 BANKS:
-- Sponsor/Issuer: Lead Bank (Kansas City) — clientsupport@lead.bank, (866) 845-9545 — via Lithic
-- Partner/Deposit: Security Service FCU, Bulverde 20336 State Hwy 46 W — business checking + paycheck split + Gen Z distribution
+- Sponsor/Issuer:
+- Partner/Deposit:
 - Processor: Lithic, KYC: Persona, Reporting: Bloom Credit
 - Reserve: $25k at Lead FBO (refundable)
 
