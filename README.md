@@ -5,7 +5,7 @@ GitHub: https://github.com/jpuhri/blue-monkey-card
 Wayback: https://web.archive.org/web/20261104232950/https://github.com/jpuhri/blue-monkey-card
 
 PRODUCT — Same Swinging Monkey On Card, Two Ways:
-1. SECURED: Deposit $100-$1000 = Limit, held in FBO at Lead Bank
+1. SECURED: Deposit $100-$1000 = Limit, held in FBO partner bank (to be announced)
 2. UNSECURED: No deposit, $500 / $1000 / $2000 limit based on score + income via Persona + Bloom Credit, soft pull
 
 3 TIERS — Same Art:
@@ -30,11 +30,11 @@ AUTO DEPOSIT BENEFITS:
 - Emergency Buffer $50 if $200 saved, Round-Ups, Auto Pay, No late fee
 
 BANKS:
-- Sponsor/Issuer:
-- Partner/Deposit:
+- Sponsor/Issuer: To Be Announced
+- Partner/Deposit: To Be Announced
 - Processor: Lithic, KYC: Persona, Reporting: Bloom Credit
-- Reserve: $25k at Lead FBO (refundable)
+- Reserve: To be determined with partner bank
 
 LEGAL:
-- Delaware C-Corp via Stripe Atlas $500, Comal County DBA $15, SSFCU business checking
+- Delaware C-Corp via Stripe Atlas $500, Comal County DBA $15
 - Trademark: BLUE MONKEY CARD, Class 36 + 9, Intent-to-Use
